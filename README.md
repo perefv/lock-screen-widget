@@ -114,10 +114,10 @@ adb install lock-screen-widget.apk
 
 ## 3. Enable the accessibility service
 
-1. Open the **Lock Screen Widget** app and tap the button that opens the accessibility settings.
+1. Open the **Lock Screen Widget** app and tap **Open accessibility settings**.
 2. Go to **Downloaded apps** → **Lock Screen Widget** and turn it on.
 3. Accept the system warning (see [why Android says it can view the screen](#why-does-android-say-it-can-view-and-control-the-screen)).
-4. Go back to the app: it should say the service is enabled. You can test it with the "lock now" button.
+4. Go back to the app: it should say the service is enabled. You can test it with **Test: lock now**.
 
 ### If the switch is greyed out ("Restricted setting")
 

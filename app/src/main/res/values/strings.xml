@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Lock Screen Widget</string>
-    <string name="widget_label">Bloquear pantalla</string>
-    <string name="widget_description">Botón para apagar la pantalla. Se desbloquea con huella.</string>
+    <string name="widget_label">Lock screen</string>
+    <string name="widget_description">Button that turns the screen off. Unlock with your fingerprint.</string>
     <string name="accessibility_label">Lock Screen Widget</string>
-    <string name="accessibility_description">Permite que el widget apague la pantalla igual que el botón de encendido, para poder desbloquear después con la huella. No lee ni recopila ningún contenido de la pantalla.</string>
-    <string name="enable_service_toast">Activa «Lock Screen Widget» en Ajustes → Accesibilidad</string>
-    <string name="status_enabled">✅ Servicio activado. Ya puedes usar el widget.</string>
-    <string name="status_disabled">⚠️ Servicio desactivado. Actívalo para que el widget funcione.</string>
-    <string name="instructions">1. Pulsa «Abrir ajustes de accesibilidad».\n2. Entra en «Apps descargadas» → «Lock Screen Widget» y actívalo.\n   Si aparece como «ajuste restringido», ve a Ajustes → Apps → Lock Screen Widget → menú ⋮ → «Permitir ajustes restringidos» y vuelve a intentarlo.\n3. Mantén pulsada la pantalla de inicio → Widgets → Lock Screen Widget y añade el botón.</string>
-    <string name="open_settings">Abrir ajustes de accesibilidad</string>
-    <string name="test_lock">Probar: bloquear ahora</string>
+    <string name="accessibility_description">Lets the widget turn the screen off just like the power button, so you can unlock with your fingerprint afterwards. It does not read or collect any screen content.</string>
+    <string name="enable_service_toast">Enable “Lock Screen Widget” in Settings → Accessibility</string>
+    <string name="status_enabled">✅ Service enabled. You can use the widget now.</string>
+    <string name="status_disabled">⚠️ Service disabled. Enable it so the widget works.</string>
+    <string name="instructions">1. Tap “Open accessibility settings”.\n2. Go to “Downloaded apps” → “Lock Screen Widget” and turn it on.\n   If it shows up as a “Restricted setting”, go to Settings → Apps → Lock Screen Widget → ⋮ menu → “Allow restricted settings” and try again.\n3. Long-press your home screen → Widgets → Lock Screen Widget and add the button.</string>
+    <string name="open_settings">Open accessibility settings</string>
+    <string name="test_lock">Test: lock now</string>
 </resources>
