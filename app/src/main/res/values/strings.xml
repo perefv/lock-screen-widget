@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lock Screen Widget</string>
+    <string name="widget_label">Bloquear pantalla</string>
+    <string name="widget_description">Botón para apagar la pantalla. Se desbloquea con huella.</string>
+    <string name="accessibility_label">Lock Screen Widget</string>
+    <string name="accessibility_description">Permite que el widget apague la pantalla igual que el botón de encendido, para poder desbloquear después con la huella. No lee ni recopila ningún contenido de la pantalla.</string>
+    <string name="enable_service_toast">Activa «Lock Screen Widget» en Ajustes → Accesibilidad</string>
+    <string name="status_enabled">✅ Servicio activado. Ya puedes usar el widget.</string>
+    <string name="status_disabled">⚠️ Servicio desactivado. Actívalo para que el widget funcione.</string>
+    <string name="instructions">1. Pulsa «Abrir ajustes de accesibilidad».\n2. Entra en «Apps descargadas» → «Lock Screen Widget» y actívalo.\n   Si aparece como «ajuste restringido», ve a Ajustes → Apps → Lock Screen Widget → menú ⋮ → «Permitir ajustes restringidos» y vuelve a intentarlo.\n3. Mantén pulsada la pantalla de inicio → Widgets → Lock Screen Widget y añade el botón.</string>
+    <string name="open_settings">Abrir ajustes de accesibilidad</string>
+    <string name="test_lock">Probar: bloquear ahora</string>
+</resources>
